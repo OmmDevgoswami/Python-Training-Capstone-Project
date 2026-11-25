@@ -1,6 +1,5 @@
 
 import sqlite3
-from pathlib import Path
 from datetime import datetime
 from pydantic_models import CrimeCreate, CrimeUpdate
 from fastapi import FastAPI, HTTPException, Query
